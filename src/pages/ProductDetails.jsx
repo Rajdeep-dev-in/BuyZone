@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useProductStore } from "../store/productStore";
 import { useParams } from "react-router-dom";
-import BreadCrumb from "../components/Ui/Breadcrumb";
+import BreadCrumb from "../components/Ui/BreadCrumb";
 import Rating from "../components/sahred/Rating";
 import { salesPrice } from "../utils/format";
 import BaseButton from "../components/sahred/BaseButton";
